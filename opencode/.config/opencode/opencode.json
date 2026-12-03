@@ -18,6 +18,11 @@
         },
         {
             "action": "external_directory",
+            "resource": "~/Library/Application Support/lazygit/*",
+            "effect": "allow"
+        },
+        {
+            "action": "external_directory",
             "resource": "/Users/tomerfisher/zesty/pod-rightsizing/*",
             "effect": "allow"
         },
@@ -79,6 +84,7 @@
                 "url": "https://api.eu2.coralogix.com/mgmt/api/v1/mcp"
             },
             "databricks-production": {
+                "disabled": true,
                 "type": "local",
                 "command": [
                     "/Users/tomerfisher/zesty/databricks-ai-dev-kit/.venv/bin/python",
@@ -93,6 +99,7 @@
                 }
             },
             "google-docs": {
+                "disabled": true,
                 "type": "remote",
                 "url": "https://docsmcp.googleapis.com/mcp/v1",
                 "oauth": {
@@ -101,13 +108,6 @@
                     "callback_port": 19876,
                     "redirect_uri": "http://127.0.0.1:19876/callback",
                     "scope": "https://www.googleapis.com/auth/documents.readonly"
-                }
-            },
-            "overcut": {
-                "type": "remote",
-                "url": "https://chat.overcut.ai/api/mcp",
-                "headers": {
-                    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiJjbXczbGJkcnUwMHF2ZmY1Mmx6dTVpbTNhIiwidXNlcklkIjoiY213M2xkMmFuMDByamZmNTI0a2RlZzdmayIsInJvbGVzIjpbXSwicGVybWlzc2lvbnMiOlsiKiJdLCJ3b3Jrc3BhY2VJZCI6ImNtZmNnbzZsZjAwMGxxb2w3OXp2amRsdWUiLCJ0eXBlIjoiQXBpVG9rZW4iLCJ0b2tlbklkIjoiY213M21xczZnMDAwbjAxaXYxNDVhN3dlaSIsImlkcCI6Imdvb2dsZSIsImlhdCI6MTc5Mzg4ODI0NCwiZXhwIjo0OTQ5NjQ4MjQ0fQ.TwEW2N8b4Ycv2FE30bceZXJJ0gMst0PkeuZFr7YsldI"
                 }
             }
         }

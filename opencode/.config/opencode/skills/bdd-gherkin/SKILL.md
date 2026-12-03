@@ -21,7 +21,7 @@ metadata:
 - Use minimal tagging - only when explicitly needed
 - Support data tables and doc strings where appropriate
 - Focus on business behavior with minimal technical context when it aids clarity
-- Always ask clarifying questions before generating scenarios
+- Ask clarifying questions before generating scenarios
 
 ## When to use me
 
@@ -192,7 +192,7 @@ Avoid over-tagging with @smoke, @regression, @critical unless specifically neede
 
 ## Scenario Scope: Default to Single-Focused
 
-**IMPORTANT: Always default to single-focused scenarios unless the user explicitly requests journey-based scenarios.**
+Use single-focused scenarios unless the user explicitly requests journey-based scenarios.
 
 ### Single-Focused Scenarios (DEFAULT)
 - Each scenario tests **one specific business rule or behavior**
@@ -214,7 +214,7 @@ Avoid over-tagging with @smoke, @regression, @critical unless specifically neede
 
 ## Questions to ask
 
-**ALWAYS ask clarifying questions before generating scenarios.** When the user requests BDD scenarios, ask:
+Before generating BDD scenarios, ask these clarifying questions:
 
 1. **What business capability or feature is this testing?**
    - Helps frame the Feature description
@@ -231,7 +231,7 @@ Avoid over-tagging with @smoke, @regression, @critical unless specifically neede
 5. **Are there common preconditions across scenarios?**
    - Determines Background section usage
 
-**Note:** Do NOT ask about single-focused vs. journey scenarios - always default to single-focused unless the user explicitly requests journeys.
+Choose single-focused scenarios without asking about scope unless the user explicitly requests journeys.
 
 Only generate scenarios after receiving answers to relevant questions.
 
@@ -468,7 +468,7 @@ Before finalizing scenarios, verify:
 7. **One action per scenario**: Keep exactly ONE When step - move data to Given context
 8. **High-level actions**: Use business-level actions like "add bookmark", not field-by-field steps
 9. **Use data tables liberally**: For 2+ fields or long values in Given steps - improves readability
-10. **Ask questions first**: Always clarify requirements before generating
+10. **Ask questions first**: Clarify requirements before generating scenarios
 11. **Review with stakeholders**: Scenarios should be readable by product owners
 12. **Use Background liberally**: Share common setup across scenarios
 13. **Prefer regular Scenarios**: Use Outlines only when truly beneficial

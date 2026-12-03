@@ -5,16 +5,22 @@
   },
   "plugins": [
     "-opencode.sidebar.mcp",
-    "./plugins/quota-usage/tui.tsx",
-    "./plugins/goal-sidebar/tui.tsx",
-    "./plugins/skills-sidebar/tui.tsx",
-    "./plugins/notification/tui.ts"
+    "./plugins/quota-usage",
+    "./plugins/goal-sidebar",
+    "./plugins/skills-sidebar",
+    "./plugins/notification",
+    "./plugins/tmux-tabs",
+    "./plugins/find-in-session",
+    "./plugins/session-title"
   ],
   "diffs": {
     "wrap": "word"
   },
+  "tabs": {
+    "mode": "off"
+  },
   "session": {
-    "sidebar": "auto",
+    "sidebar": "hide",
     "scrollbar": false,
     "thinking": "hide",
     "permissions": "prompt"
